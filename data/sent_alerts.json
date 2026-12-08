@@ -5,7 +5,8 @@
   ],
   "GOOGL": [
     10,
-    20
+    20,
+    30
   ],
   "TSLA": [
     10,
@@ -50,5 +51,5 @@
     40,
     50
   ],
-  "_market_status": "pullback"
+  "_market_status": "correction"
 }
