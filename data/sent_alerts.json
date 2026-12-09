@@ -1,8 +1,6 @@
 {
   "AAPL": [],
-  "AMZN": [
-    10
-  ],
+  "AMZN": [],
   "GOOGL": [
     10,
     20,
@@ -51,5 +49,5 @@
     40,
     50
   ],
-  "_market_status": "correction"
+  "_market_status": "pullback"
 }
