@@ -17,7 +17,8 @@
     10
   ],
   "MSFT": [
-    10
+    10,
+    20
   ],
   "NVDA": [
     10,
@@ -33,11 +34,15 @@
     50
   ],
   "WMT": [],
-  "^GSPC": [],
+  "^GSPC": [
+    10
+  ],
   "^IXIC": [
     10
   ],
-  "^DJI": [],
+  "^DJI": [
+    10
+  ],
   "BTC-USD": [
     10,
     20,
@@ -52,5 +57,5 @@
     40,
     50
   ],
-  "_market_status": "pullback"
+  "_market_status": "correction"
 }
